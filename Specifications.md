@@ -5,8 +5,14 @@
 * Standards allow a range between 80% and 200%
 
 ### X-Dimension / Module Width
-The width of the narrowest bar, other bars are a multiple of the X-dimension. 
+The width/offset of a single bar. Other bars are a multiple of this X-dimension.
 * 0.33 mm (100%)
+
+### Bar Width Reduction (BWR)
+1. An adjustment to compensate for dot gain
+For example if your printer tells you that the line width will increase by 0.01mm, you should use a Bar Width Reduction value of 0.01 mm. This does not change the width or X-Dimension of symbol. Only the bar width,
+
+NOTE: You can enter a negative value if you want to print thicker and not thinner bars.
 
 ### Bar Height
 * 16 mm (Absolute minimum)
