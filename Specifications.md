@@ -9,17 +9,16 @@ The width/offset of a single bar. Other bars are a multiple of this X-dimension.
 * 0.33 mm (100%)
 
 ### Bar Width Reduction (BWR)
-1. An adjustment to compensate for dot gain
-For example if your printer tells you that the line width will increase by 0.01mm, you should use a Bar Width Reduction value of 0.01 mm. This does not change the width or X-Dimension of symbol. Only the bar width,
+An adjustment to compensate for dot gain. If your printer tells you that the line width will increase by 0.01mm, you should use a Bar Width Reduction value of 0.01 mm. This does not change the width or X-Dimension of symbol. It affects the final bar width. (Not to be confused with X-dimension or Module Width)
 
-NOTE: You can enter a negative value if you want to print thicker and not thinner bars.
+*Note*: You can enter a negative value if you want to print thicker and not thinner bars.
 
 ### Bar Height
 * 16 mm (Absolute minimum)
 
 ### Quiet Zone dimensions
 Extra space must be provided to allow for printing variations. This space increases or decreases linear with magnification of symbol.
-* 3.75 mm
+* 3.75 mm (More recommended)
 
 ### Placing requirements
 * The barcode must be no closer than 8 mm to a seam or packaging fold
