@@ -1,4 +1,4 @@
-## For consumer units
+## Consumer units
 
 ### Magnification
 * Target is 100%
@@ -23,3 +23,6 @@ Extra space must be provided to allow for printing variations. This space increa
 ### Placing requirements
 * The barcode must be no closer than 8 mm to a seam or packaging fold
 * For small cylindrical products, the barcode must be positioned vertically (ladder orientation)
+
+### Remarks
+Please note that the [GS1 specification](https://www.gs1.org/docs/barcodes/GS1_General_Specifications.pdf) recommends that for digits 1, 2, 7, 8 the dark and light modules are reduced or enlarged by one-thirteenth of module-width to provide a uniform distribution of bar width tolerances and thereby improving scanning reliability. ID Barcode Maker tries to create good barcodes based on PPI/DPI adjustments instead so there is no need for the tolerance distribution.
